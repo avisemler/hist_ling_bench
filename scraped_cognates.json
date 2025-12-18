@@ -1,0 +1,524 @@
+[
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/nadraz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Gothic",
+    "word1": "𐌽𐌰𐌳𐍂𐍃",
+    "word2_language": "Old Norse",
+    "word2": "naðr",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/raduraz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "rǫðull",
+    "word2_language": "Icelandic",
+    "word2": "röðull",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/idisiz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old English",
+    "word1": "ides",
+    "word2_language": "Old High German",
+    "word2": "itis",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/rafsijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old English",
+    "word1": "refsan",
+    "word2_language": "Icelandic",
+    "word2": "refsa",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/magraz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Swedish",
+    "word1": "mager",
+    "word2_language": "Old Norse",
+    "word2": "magr",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/daigaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "deigr",
+    "word2_language": "Icelandic",
+    "word2": "deigur",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/idi-",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "German",
+    "word1": "it-",
+    "word2_language": "Old English",
+    "word2": "ed-",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/-s",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Latin",
+    "word1": "-s",
+    "word2_language": "Ancient Greek",
+    "word2": "-ς",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/séh₂gyeti",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Hittite",
+    "word1": "𒊭𒀀𒆠𒄑𒍣",
+    "word2_language": "Latin",
+    "word2": "sāgiō",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/éǵh₂",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Tocharian B",
+    "word1": "ñaś",
+    "word2_language": "Armenian",
+    "word2": "ես",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/ǵénh₁tōr",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "γενέτωρ",
+    "word2_language": "Avestan",
+    "word2": "𐬰𐬄𐬚𐬀𐬭",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/ǵénh₁tōr",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Avestan",
+    "word1": "𐬰𐬄𐬚𐬀𐬭",
+    "word2_language": "Ancient Greek",
+    "word2": "γενέτωρ",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/énu",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Old Persian",
+    "word1": "𐎠𐎵𐎺",
+    "word2_language": "Latin",
+    "word2": "in-",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kaflaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old English",
+    "word1": "ċeafl",
+    "word2_language": "English",
+    "word2": "jowl",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/abanemaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "afnema",
+    "word2_language": "Old High German",
+    "word2": "abaneman",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/daigijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "deigja",
+    "word2_language": "Icelandic",
+    "word2": "deigja",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/abnijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Faroese",
+    "word1": "evna",
+    "word2_language": "Norwegian",
+    "word2": "emna",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/dagaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "German",
+    "word1": "Tag",
+    "word2_language": "Luxembourgish",
+    "word2": "Dag",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kaibaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Norwegian",
+    "word1": "keiv",
+    "word2_language": "Danish",
+    "word2": "ked",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/ōgijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Icelandic",
+    "word1": "ægja",
+    "word2_language": "Old Norse",
+    "word2": "ǿgja",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kaipaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Norwegian Bokmål",
+    "word1": "keip",
+    "word2_language": "Icelandic",
+    "word2": "keipur",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/dagawerką",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Icelandic",
+    "word1": "dagverk",
+    "word2_language": "Old English",
+    "word2": "dæġweorc",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/sa",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Faroese",
+    "word1": "sá",
+    "word2_language": "Afrikaans",
+    "word2": "die",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/bʰéh₂ti",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Latin",
+    "word1": "for",
+    "word2_language": "Ancient Greek",
+    "word2": "φημί",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/dayh₂wḗr",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "δᾱήρ",
+    "word2_language": "Lithuanian",
+    "word2": "di̇́everis",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/bʰéreti",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Latvian",
+    "word1": "bḕrt",
+    "word2_language": "Tocharian B",
+    "word2": "pär-",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/bʰébʰrus",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Old Irish",
+    "word1": "Bibar",
+    "word2_language": "Latin",
+    "word2": "fiber",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/némos",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "νέμος",
+    "word2_language": "Latin",
+    "word2": "nemus",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/fadurbanô",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "fǫðurbani",
+    "word2_language": "Icelandic",
+    "word2": "föðurbani",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/raginą",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old High German",
+    "word1": "regin",
+    "word2_language": "Old English",
+    "word2": "reġin",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/wadą",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Danish",
+    "word1": "vad",
+    "word2_language": "Old English",
+    "word2": "wæd",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/-ōną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Gothic",
+    "word1": "-𐍉𐌽",
+    "word2_language": "Old Norse",
+    "word2": "-a",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/Raginaharjaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "Ragnarr",
+    "word2_language": "Italian",
+    "word2": "Raniero",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/wadjōną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Faroese",
+    "word1": "vedda",
+    "word2_language": "Luxembourgish",
+    "word2": "wetten",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/ēbanþs",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Yiddish",
+    "word1": "אָוונט",
+    "word2_language": "Swedish",
+    "word2": "afton",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/fadurgardaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old Norse",
+    "word1": "fǫðurgarðr",
+    "word2_language": "Icelandic",
+    "word2": "föðurgarður",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/idiwītą",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old English",
+    "word1": "edwīt",
+    "word2_language": "Old High German",
+    "word2": "itwīz",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/dagāną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Old English",
+    "word1": "dagian",
+    "word2_language": "Old High German",
+    "word2": "tagēn",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/déh₂itis",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Albanian",
+    "word1": "ditë",
+    "word2_language": "Ancient Greek",
+    "word2": "δαῖσις",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/h₁éh₁tmō",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Tocharian B",
+    "word1": "āñme",
+    "word2_language": "Tocharian A",
+    "word2": "āñcäm",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/déh₁",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Old Irish",
+    "word1": "dí-",
+    "word2_language": "Irish",
+    "word2": "de",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/-iHnos",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Armenian",
+    "word1": "-այն",
+    "word2_language": "Sanskrit",
+    "word2": "-ईन",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/-r̥",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Hittite",
+    "word1": "-𒅈",
+    "word2_language": "Latin",
+    "word2": "-or/-ur",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/ténos",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Latin",
+    "word1": "tenus",
+    "word2_language": "Sanskrit",
+    "word2": "तनस्",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/ís",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Albanian",
+    "word1": "ai",
+    "word2_language": "Albanian",
+    "word2": "ajo",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/laguz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Norwegian Nynorsk",
+    "word1": "log",
+    "word2_language": "Swedish",
+    "word2": "lag",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/sabjaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "German",
+    "word1": "entseben",
+    "word2_language": "Dutch",
+    "word2": "beseffen",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/daigijǭ",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Swedish",
+    "word1": "deja",
+    "word2_language": "English",
+    "word2": "dairy",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kaizwijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "English",
+    "word1": "char",
+    "word2_language": "Faroese",
+    "word2": "koyra",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kagô",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Scots",
+    "word1": "cag",
+    "word2_language": "Icelandic",
+    "word2": "kaggi",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/dailijaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Norwegian Nynorsk",
+    "word1": "dela",
+    "word2_language": "Old Norse",
+    "word2": "deila",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/kalaną",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "Icelandic",
+    "word1": "kala",
+    "word2_language": "Old Norse",
+    "word2": "kala",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Germanic/sagjaz",
+    "proto_language": "Proto-Germanic",
+    "word1_language": "English",
+    "word1": "segge",
+    "word2_language": "Icelandic",
+    "word2": "seggur",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/dḗyḱst",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "ἔδειξᾰ",
+    "word2_language": "Latin",
+    "word2": "dīxī",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/déh₃rom",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "δῶρον",
+    "word2_language": "Armenian",
+    "word2": "տուր",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/-we",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "ἤ",
+    "word2_language": "Latin",
+    "word2": "-ve",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/íh₁",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Ancient Greek",
+    "word1": "-ῑ́",
+    "word2_language": "Old English",
+    "word2": "ī-",
+    "is_cognate": true
+  },
+  {
+    "proto_word": "Reconstruction:Proto-Indo-European/tḗtḱti",
+    "proto_language": "Proto-Indo-European",
+    "word1_language": "Old Persian",
+    "word1": "𐏃𐎫𐎧𐏁𐎫𐎡𐎹",
+    "word2_language": "Tocharian B",
+    "word2": "tāks-",
+    "is_cognate": true
+  }
+]

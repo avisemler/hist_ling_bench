@@ -1,0 +1,13 @@
+*.key
+
+logs/
+
+cognates.csv
+false_cognates.csv
+false_cognates.json
+scraped_cognates.csv
+
+__pycache__/
+
+shuffle_csv.py
+debug_parse.py
